@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한올 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1b1d22; --soft: #5a5f6b; --line: #e4e6ec; --accent: #D4562F; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8e9ee; --soft: #a4a8b4; --line: #30333b; --accent: #F08A62; --bg: #131418; } }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+         word-break: keep-all; overflow-wrap: anywhere; }
+  nav { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav div { max-width: 720px; margin: 0 auto; padding: 12px 24px; display: flex; gap: 20px; }
+  nav a { color: var(--soft); text-decoration: none; font-weight: 600; }
+  nav a:hover { color: var(--accent); }
+  main { max-width: 720px; margin: 0 auto; padding: 8px 24px 80px; }
+  section { padding-top: 40px; scroll-margin-top: 48px; }
+  section + section { margin-top: 40px; border-top: 4px solid var(--line); }
+  h1 { font-size: 28px; line-height: 1.3; margin: 0 0 8px; }
+  h1 + p { color: var(--soft); margin-top: 0; }
+  h2 { font-size: 19px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<nav><div><a href="#ko" lang="ko">한국어</a> <a href="#en" lang="en">English</a></div></nav>
+<main>
+<section id="ko" lang="ko">
+<h1>한올 개인정보처리방침</h1>
+<p>시행일: 2026년 12월 22일</p>
+<p>한올(이하 "앱")은 PVerve가 만든 뜨개질·십자수 프로젝트 관리 앱입니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+<h2>1. 요약</h2>
+<ul>
+<li>회원가입·로그인이 없습니다. 개발자는 서버를 운영하지 않습니다.</li>
+<li>프로젝트·도안·사진·재료·메모는 <strong>사용자의 기기 안에만</strong> 저장되고 개발자에게 전송되지 않습니다.</li>
+<li>앱을 더 낫게 만들기 위해 이름·내용이 없는 <strong>사용 통계</strong>와 <strong>오류 보고</strong>를 Google Firebase로 보냅니다(3항).</li>
+<li>무료 버전에는 <strong>Google AdMob</strong> 광고가 나옵니다(4항). 프리미엄을 구매하면 광고 서비스를 시작하지 않습니다.</li>
+</ul>
+<h2>2. 기기 안에만 저장되는 정보</h2>
+<p>앱을 쓰는 동안 아래 정보가 <strong>사용자의 기기 안에만</strong> 저장됩니다. 개발자를 포함해 누구에게도 전송되지 않습니다.</p>
+<ul>
+<li>프로젝트: 이름, 수공예 종류, 단수·보조 카운터, 목표 단수, 완성한 날, 링크(유튜브·웹 주소)</li>
+<li>도안: 사용자가 고른 PDF·사진 파일의 사본, 지금 단 표시 위치, 십자수 칸 격자와 칠한 칸</li>
+<li>재료 보관함: 실·바늘·십자수 실의 이름·브랜드·양·메모·사진(사본), 살 것 목록, 프로젝트에 쓴 재료</li>
+<li>설정: 테마, 볼륨 버튼으로 세기, 화면 켜 두기, 진동</li>
+<li>프리미엄 이용 상태(오프라인에서도 쓰기 위한 기록)</li>
+</ul>
+<p>도안과 재료 사진은 사용자가 시스템 파일·사진 선택기로 직접 고른 것만 앱 안으로 복사합니다. 앱은 저장소·카메라 권한을 요청하지 않습니다.</p>
+<p>앱을 삭제하거나 앱 데이터를 지우면(Android 설정 &gt; 애플리케이션 &gt; 한올 &gt; 저장공간 &gt; 데이터 삭제) 언제든 모두 지울 수 있습니다.</p>
+<h2>3. 사용 통계와 오류 보고 (Google Firebase)</h2>
+<p>앱은 Google LLC의 <strong>Firebase Analytics</strong>와 <strong>Firebase Crashlytics</strong>를 사용합니다.</p>
+<ul>
+<li><strong>사용 통계</strong>: 어떤 화면을 열었는지, 카운터를 눌렀는지, 프로젝트를 만들었는지 같은 기능 사용 이벤트를 보냅니다. 프로젝트 이름, 도안·사진, 메모, 검색어, 계산기에 넣은 값 같은 <strong>내용은 보내지 않습니다.</strong> 이와 함께 Firebase가 앱 인스턴스 ID, 기기·앱 정보(모델, OS 버전, 언어, 앱 버전), IP 주소를 바탕으로 한 대략적인 지역을 처리할 수 있습니다.</li>
+<li><strong>오류 보고</strong>: 앱이 비정상 종료되면 오류가 난 코드 위치, 기기·앱 정보, 설치 식별자를 보냅니다.</li>
+</ul>
+<p>이 정보는 기능 개선과 오류 수정에만 쓰고, 개인을 식별하거나 판매하지 않습니다. Google의 처리는 Google 개인정보처리방침(<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>)과 Firebase 개인정보 안내(<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>)를 따릅니다.</p>
+<h2>4. 광고 (Google AdMob)</h2>
+<p>무료 버전은 Google AdMob 광고를 <strong>프로젝트 목록, 재료 보관함, 완성 화면에서만</strong> 보여 줍니다. <strong>카운터·도안·십자수 칸 표시 화면, 알림창, 위젯에는 광고가 없습니다.</strong></p>
+<p>광고를 불러올 때 Google 모바일 광고 SDK가 다음 정보를 수집·처리할 수 있습니다.</p>
+<ul>
+<li>광고 ID 및 기타 기기 식별자</li>
+<li>기기·앱 정보(모델, OS 버전, 언어, 앱 버전)</li>
+<li>IP 주소와 이를 바탕으로 한 대략적인 위치</li>
+<li>광고 상호작용(노출, 누름)과 진단 정보</li>
+</ul>
+<p>Google은 이 정보를 광고 표시·측정, 부정 행위 방지, 그리고 사용자가 허용한 경우 맞춤 광고에 씁니다. 자세한 내용은 "Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방법"(<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>)을 참고하세요.</p>
+<ul>
+<li><strong>동의</strong>: 사는 지역의 법이 광고 동의를 요구하는 경우 광고를 요청하기 전에 Google 동의 도구로 동의를 묻습니다. 그런 지역에서는 <strong>설정 &gt; 광고 개인정보 선택</strong>에서 언제든 바꿀 수 있습니다.</li>
+<li><strong>광고 ID</strong>: 기기 설정(설정 &gt; 개인정보 보호 &gt; 광고, 또는 설정 &gt; Google &gt; 광고)에서 광고 ID를 재설정·삭제하거나 맞춤 광고를 끌 수 있습니다.</li>
+<li><strong>프리미엄</strong>: 프리미엄을 구매하면 광고 SDK를 시작하지 않고 광고를 요청하지 않습니다.</li>
+</ul>
+<h2>5. 결제</h2>
+<p>프리미엄 결제는 <strong>Google Play</strong>가 처리합니다. 앱은 카드 번호 등 결제 정보를 받거나 볼 수 없습니다. 구매 확인은 Google Play 결제 서비스를 통해 이루어지고, 기기에는 프리미엄 이용 여부만 저장합니다.</p>
+<h2>6. 백업</h2>
+<ul>
+<li><strong>백업 파일</strong>: 설정의 "백업 만들기"는 기록을 파일 하나로 만들어 <strong>사용자가 고른 곳</strong>에만 저장합니다. 앱이 이 파일을 어디로 보내지 않습니다.</li>
+<li><strong>휴대폰 백업</strong>: 휴대폰의 백업 기능을 켜 두면 앱의 기기 안 기록이 사용자의 Google 계정 백업에 포함될 수 있습니다. 이는 사용자의 백업이며 개발자는 볼 수 없습니다.</li>
+</ul>
+<h2>7. 권한</h2>
+<ul>
+<li><strong>알림</strong>: 알림창·잠금화면 카운터와 반복 알림을 쓸 때만 요청합니다.</li>
+<li><strong>인터넷</strong>: 3·4·5항의 Google 서비스(Firebase, 광고와 동의, Google Play 결제)가 사용합니다. 앱은 프로젝트·도안·재료 기록을 인터넷으로 보내지 않습니다.</li>
+<li><strong>광고 ID</strong>: 4항처럼 Google 모바일 광고 SDK가 사용합니다.</li>
+</ul>
+<p>링크(유튜브·웹 도안)는 앱 안에서 열지 않고 사용자의 브라우저나 유튜브 앱으로 엽니다.</p>
+<h2>8. 아동</h2>
+<p>앱은 일반 이용자를 위한 것이며 13세 미만 아동을 대상으로 하지 않습니다. 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+<h2>9. 이용자의 권리</h2>
+<p>개발자는 서버에 이용자 정보를 보관하지 않으므로 기기 안의 정보는 전적으로 이용자가 관리합니다(2항). Google이 처리하는 정보는 3·4항의 방법을 쓰거나 Google에 문의할 수 있습니다. 개인정보에 관한 문의·요청은 아래 이메일로 보내 주세요.</p>
+<h2>10. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지와 시행일을 고치고, 중요한 변경은 앱 업데이트로도 알립니다.</p>
+<h2>11. 문의</h2>
+<ul>
+<li>개발자: PVerve</li>
+<li>이메일: <a href="mailto:help.pverve+hanol@gmail.com">help.pverve+hanol@gmail.com</a></li>
+</ul>
+<p>DMC는 DMC의 상표이며, 한올은 DMC와 관계가 없습니다.</p>
+</section>
+<section id="en" lang="en">
+<h1>Hanol Privacy Policy</h1>
+<p>Effective date: December 22, 2026</p>
+<p>Hanol ("the app") is a knitting and cross-stitch project app made by PVerve. This policy explains what information the app handles and how.</p>
+<h2>1. Summary</h2>
+<ul>
+<li>There is no sign-up or login. The developer does not run any server.</li>
+<li>Your projects, patterns, photos, supplies and notes are stored <strong>only on your device</strong> and are never sent to the developer.</li>
+<li>To improve the app, it sends <strong>usage statistics</strong> and <strong>crash reports</strong> without names or content to Google Firebase (section 3).</li>
+<li>The free version shows <strong>Google AdMob</strong> ads (section 4). If you buy Premium, the ad service is not started.</li>
+</ul>
+<h2>2. Information stored only on your device</h2>
+<p>While you use the app, the following is stored <strong>only on your device</strong> and is not sent to anyone, including the developer.</p>
+<ul>
+<li>Projects: name, craft type, row and secondary counters, row target, completion date, links (YouTube and web addresses)</li>
+<li>Patterns: copies of the PDF or image files you choose, the current row marker, cross-stitch grids and marked stitches</li>
+<li>Stash: names, brands, amounts, notes and photos (copies) of yarn, needles and floss, the shopping list, and supplies used in projects</li>
+<li>Settings: theme, volume-button counting, keep screen on, vibration</li>
+<li>Premium status (so it works offline)</li>
+</ul>
+<p>Pattern files and supply photos are copied into the app only when you pick them with the system file or photo picker. The app does not request storage or camera permissions.</p>
+<p>You can delete everything at any time by uninstalling the app or clearing its data (Android Settings &gt; Apps &gt; Hanol &gt; Storage &gt; Clear data).</p>
+<h2>3. Usage statistics and crash reports (Google Firebase)</h2>
+<p>The app uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> by Google LLC.</p>
+<ul>
+<li><strong>Usage statistics</strong>: feature-use events such as which screen was opened, counter taps, or a project being created. <strong>Content is never sent</strong> — no project names, patterns, photos, notes, search terms or calculator values. Firebase may also process an app instance ID, device and app information (model, OS version, language, app version), and an approximate region derived from the IP address.</li>
+<li><strong>Crash reports</strong>: if the app crashes, it sends where in the code the error happened, device and app information, and an installation identifier.</li>
+</ul>
+<p>This information is used only to improve features and fix bugs. It is not used to identify you and is never sold. Google's processing follows the Google Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) and Firebase's privacy information (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>).</p>
+<h2>4. Ads (Google AdMob)</h2>
+<p>The free version shows Google AdMob ads <strong>only on the project list, the stash, and the completion screen</strong>. <strong>There are no ads on the counter, pattern or cross-stitch screens, in notifications, or in widgets.</strong></p>
+<p>When loading ads, the Google Mobile Ads SDK may collect and process:</p>
+<ul>
+<li>The advertising ID and other device identifiers</li>
+<li>Device and app information (model, OS version, language, app version)</li>
+<li>IP address and an approximate location derived from it</li>
+<li>Ad interactions (impressions, clicks) and diagnostics</li>
+</ul>
+<p>Google uses this information to show and measure ads, prevent fraud, and, if you allow it, personalize ads. See "How Google uses information from sites or apps that use our services" (<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>).</p>
+<ul>
+<li><strong>Consent</strong>: where the law requires consent for ads, the app asks through Google's consent tool before requesting ads. In those regions you can change your choice at any time in <strong>Settings &gt; Ad privacy choices</strong>.</li>
+<li><strong>Advertising ID</strong>: you can reset or delete your advertising ID, or turn off personalized ads, in your device settings (Settings &gt; Privacy &gt; Ads, or Settings &gt; Google &gt; Ads).</li>
+<li><strong>Premium</strong>: with Premium, the ads SDK is not started and no ads are requested.</li>
+</ul>
+<h2>5. Payments</h2>
+<p>Premium payments are handled by <strong>Google Play</strong>. The app never receives or sees your card number or other payment details. Purchases are verified through Google Play Billing, and the device stores only whether Premium is active.</p>
+<h2>6. Backups</h2>
+<ul>
+<li><strong>Backup files</strong>: "Create backup" in Settings saves your records as a single file <strong>only where you choose</strong>. The app does not send this file anywhere.</li>
+<li><strong>Phone backup</strong>: if your phone's backup is turned on, the app's on-device records may be included in your Google account backup. This is your own backup; the developer cannot see it.</li>
+</ul>
+<h2>7. Permissions</h2>
+<ul>
+<li><strong>Notifications</strong>: requested only when you use the notification or lock-screen counter and repeat reminders.</li>
+<li><strong>Internet</strong>: used by the Google services in sections 3, 4 and 5 (Firebase, ads and consent, Google Play Billing). The app does not send your projects, patterns or stash over the internet.</li>
+<li><strong>Advertising ID</strong>: used by the Google Mobile Ads SDK as described in section 4.</li>
+</ul>
+<p>Links (YouTube lessons, web patterns) open in your browser or the YouTube app, not inside Hanol.</p>
+<h2>8. Children</h2>
+<p>The app is meant for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+<h2>9. Your rights</h2>
+<p>The developer keeps no user information on a server, so you fully control the information on your device (section 2). For information processed by Google, use the options in sections 3 and 4 or contact Google. For any privacy question or request, email us at the address below.</p>
+<h2>10. Changes</h2>
+<p>If this policy changes, we will update this page and its effective date, and announce important changes in an app update.</p>
+<h2>11. Contact</h2>
+<ul>
+<li>Developer: PVerve</li>
+<li>Email: <a href="mailto:help.pverve+hanol@gmail.com">help.pverve+hanol@gmail.com</a></li>
+</ul>
+<p>DMC is a trademark of DMC. Hanol is not affiliated with DMC.</p>
+</section>
+</main>
+</body>
+</html>
