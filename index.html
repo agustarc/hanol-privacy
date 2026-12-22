@@ -44,13 +44,13 @@
 <h2>2. 기기 안에만 저장되는 정보</h2>
 <p>앱을 쓰는 동안 아래 정보가 <strong>사용자의 기기 안에만</strong> 저장됩니다. 개발자를 포함해 누구에게도 전송되지 않습니다.</p>
 <ul>
-<li>프로젝트: 이름, 수공예 종류, 단수·보조 카운터, 목표 단수, 완성한 날, 링크(유튜브·웹 주소)</li>
+<li>프로젝트: 이름, 수공예 종류, 단수·보조 카운터, 목표 단수, 작업 타이머 시간, 완성한 날, 완성 사진(사본), 링크(유튜브·웹 주소)</li>
 <li>도안: 사용자가 고른 PDF·사진 파일의 사본, 지금 단 표시 위치, 십자수 칸 격자와 칠한 칸</li>
 <li>재료 보관함: 실·바늘·십자수 실의 이름·브랜드·양·메모·사진(사본), 살 것 목록, 프로젝트에 쓴 재료</li>
 <li>설정: 테마, 볼륨 버튼으로 세기, 화면 켜 두기, 진동</li>
 <li>프리미엄 이용 상태(오프라인에서도 쓰기 위한 기록)</li>
 </ul>
-<p>도안과 재료 사진은 사용자가 시스템 파일·사진 선택기로 직접 고른 것만 앱 안으로 복사합니다. 앱은 저장소·카메라 권한을 요청하지 않습니다.</p>
+<p>도안과 재료·완성 사진은 사용자가 시스템 파일·사진 선택기로 직접 고른 것만 앱 안으로 복사합니다. 앱은 저장소·카메라 권한을 요청하지 않습니다.</p>
 <p>앱을 삭제하거나 앱 데이터를 지우면(Android 설정 &gt; 애플리케이션 &gt; 한올 &gt; 저장공간 &gt; 데이터 삭제) 언제든 모두 지울 수 있습니다.</p>
 <h2>3. 사용 통계와 오류 보고 (Google Firebase)</h2>
 <p>앱은 Google LLC의 <strong>Firebase Analytics</strong>와 <strong>Firebase Crashlytics</strong>를 사용합니다.</p>
@@ -84,6 +84,7 @@
 <h2>7. 권한</h2>
 <ul>
 <li><strong>알림</strong>: 알림창·잠금화면 카운터와 반복 알림을 쓸 때만 요청합니다.</li>
+<li><strong>마이크</strong>: 카운터·도안 화면에서 "말로 세기"를 켤 때만 요청합니다. 켜 둔 화면이 보이는 동안에만 듣고, 화면을 떠나거나 끄면 멈춥니다. 말은 휴대폰의 음성 인식 기능으로 글자로 바꾸며 가능하면 기기 안에서 처리합니다. 기기에 따라 휴대폰의 음성 인식 서비스(예: Google)가 처리할 수 있고, 이는 그 서비스의 방침을 따릅니다. 한올은 소리나 알아들은 말을 저장하거나 보내지 않고, "다음"·"취소" 같은 명령만 카운터에 씁니다.</li>
 <li><strong>인터넷</strong>: 3·4·5항의 Google 서비스(Firebase, 광고와 동의, Google Play 결제)가 사용합니다. 앱은 프로젝트·도안·재료 기록을 인터넷으로 보내지 않습니다.</li>
 <li><strong>광고 ID</strong>: 4항처럼 Google 모바일 광고 SDK가 사용합니다.</li>
 </ul>
@@ -115,13 +116,13 @@
 <h2>2. Information stored only on your device</h2>
 <p>While you use the app, the following is stored <strong>only on your device</strong> and is not sent to anyone, including the developer.</p>
 <ul>
-<li>Projects: name, craft type, row and secondary counters, row target, completion date, links (YouTube and web addresses)</li>
+<li>Projects: name, craft type, row and secondary counters, row target, work timer time, completion date, finished photo (copy), links (YouTube and web addresses)</li>
 <li>Patterns: copies of the PDF or image files you choose, the current row marker, cross-stitch grids and marked stitches</li>
 <li>Stash: names, brands, amounts, notes and photos (copies) of yarn, needles and floss, the shopping list, and supplies used in projects</li>
 <li>Settings: theme, volume-button counting, keep screen on, vibration</li>
 <li>Premium status (so it works offline)</li>
 </ul>
-<p>Pattern files and supply photos are copied into the app only when you pick them with the system file or photo picker. The app does not request storage or camera permissions.</p>
+<p>Pattern files, supply photos and finished photos are copied into the app only when you pick them with the system file or photo picker. The app does not request storage or camera permissions.</p>
 <p>You can delete everything at any time by uninstalling the app or clearing its data (Android Settings &gt; Apps &gt; Hanol &gt; Storage &gt; Clear data).</p>
 <h2>3. Usage statistics and crash reports (Google Firebase)</h2>
 <p>The app uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> by Google LLC.</p>
@@ -155,6 +156,7 @@
 <h2>7. Permissions</h2>
 <ul>
 <li><strong>Notifications</strong>: requested only when you use the notification or lock-screen counter and repeat reminders.</li>
+<li><strong>Microphone</strong>: requested only when you turn on voice counting on the counter or pattern screen. Hanol listens only while that screen is visible and stops when you leave it or turn it off. Speech is turned into text by your phone's speech recognition, on the device when available. On some devices your phone's speech recognition service (for example Google) may process it under that service's own policy. Hanol does not store or send the audio or the recognized words; it only uses commands like "next" and "undo" for the counter.</li>
 <li><strong>Internet</strong>: used by the Google services in sections 3, 4 and 5 (Firebase, ads and consent, Google Play Billing). The app does not send your projects, patterns or stash over the internet.</li>
 <li><strong>Advertising ID</strong>: used by the Google Mobile Ads SDK as described in section 4.</li>
 </ul>
